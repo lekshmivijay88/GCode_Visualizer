@@ -1,0 +1,19 @@
+(Pocket demo - 100x50mm with rounded corners)
+G21
+G90
+G0 Z5
+G0 X10 Y10
+
+; --- First depth pass ---
+G1 Z-1 F800
+G1 X90 Y10 F800
+G3 X100 Y20 I0 J10
+G1 X100 Y40
+G3 X90 Y50 I-10 J0
+G1 X10 Y50
+G3 X0 Y40 I0 J-10
+G1 X0 Y20
+G3 X10 Y10 I10 J0
+
+G0 Z10
+M30
